@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+/* Style de base pour l'univers PHARMZ en CSS classique pour éviter les bugs d'apply */
+body {
+  background-color: black;
+  color: white;
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Effet de dégradé métallique pour les titres */
+.text-gradient {
+  background-image: linear-gradient(to right, #f97316, #dc2626, #eab308);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
